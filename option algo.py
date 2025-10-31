@@ -59,4 +59,5 @@ plt.grid(True)
 plt.show()
 
 # Display events
-for
+for i, e in enumerate(events):
+    print(f"Step {i+1}: {e} | Bid={algo_bids[i]} | Ask={algo_asks[i]}")
